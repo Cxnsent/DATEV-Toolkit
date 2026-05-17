@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { @apply bg-zinc-950 text-zinc-100; }
+*:focus-visible { @apply outline outline-2 outline-offset-2 outline-cyan-400; }

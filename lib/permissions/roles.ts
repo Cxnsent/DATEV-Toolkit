@@ -1,0 +1,1 @@
+export const rolePermissions = {owner:["*"],admin:["*"],accountant:["invoice:create","invoice:issue","invoice:correct"],sales:["invoice:draft","customers:write","products:write"],viewer:["read"]} as const;
