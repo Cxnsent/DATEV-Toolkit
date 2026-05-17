@@ -1,0 +1,4 @@
+export type InvoiceStatus = "draft"|"internal_checked"|"technically_validated"|"externally_validated"|"issued"|"sent"|"paid"|"overdue"|"corrected"|"cancelled";
+export type InvoiceType = "sonstige"|"pdf"|"xrechnung"|"zugferd"|"korrektur"|"storno"|"proforma"|"abschlag"|"anzahlung"|"schluss";
+export type ValidationMessage = {severity:"error"|"warning"|"info";code:string;field_path:string;message:string;recommendation:string;blocking:boolean;source:"internal"|"xrechnung"|"zugferd"|"external"};
+export type Invoice = {id:string;organizationId:string;type:InvoiceType;status:InvoiceStatus;number?:string;issueDate?:string;serviceDate?:string;customerName?:string;sellerName?:string;totalGross:string;currency:string;buyerType:"b2b_inland"|"b2b_eu"|"b2b_drittland"|"b2c"|"public"|"kleinunternehmer";leitwegId?:string;isSmallAmount:boolean;items:Array<{description:string;qty:string;unit:string;netUnit:string;taxRate:string}>};

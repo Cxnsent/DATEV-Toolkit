@@ -1,0 +1,1 @@
+export function ComplianceWarningBox(){return <div className="rounded border border-amber-500/40 bg-amber-500/10 p-3 text-sm">Hinweis: Interne Validierung ist keine Rechtsberatung. PDF ist keine E‑Rechnung; bei E‑Rechnung ist XML führend.</div>}
